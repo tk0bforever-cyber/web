@@ -1,0 +1,10 @@
+<video id="video" controls autoplay></video>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js"></script>
+<script>
+const video = document.getElementById('video');
+const hls = new Hls();
+
+hls.loadSource('https://ejemplo.gob/stream.m3u8');
+hls.attachMedia(video);
+</script>
